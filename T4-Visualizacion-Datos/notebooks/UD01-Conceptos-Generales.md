@@ -279,7 +279,7 @@ Los Recursos de la unidad incluyen material sobre estos tipos de gráficos; este
 9. **Calidad primero:** un gráfico impecable sobre datos malos engaña mejor.
 10. Barras ordenadas y desde cero; pastel solo con pocas categorías.
 
-## Referencias (APA 6 — confirmar en el campus la edición exigida para las entregas)
+## Referencias (APA 7)
 
 **Bibliografía oficial de la unidad** (consultar para ampliar):
 
@@ -293,6 +293,6 @@ Nussbaumer, C. (2017). *Storytelling con datos. Visualización de datos para pro
 
 Friendly, M. (2002). Visions and re-visions of Charles Joseph Minard. *Journal of Educational and Behavioral Statistics, 27*(1), 31–52.
 
-Friendly, M. (2006). A brief history of data visualization. In C. Chen, W. Härdle, & A. Unwin (Eds.), *Handbook of computational statistics: Data visualization* (Vol. III). Heidelberg, Alemania: Springer-Verlag. Recuperado de http://datavis.ca/papers/hbook.pdf *(versión preprint, la que cita la guía; el año y las páginas de la versión finalmente publicada por Springer varían según la fuente: verificar antes de citarla en una entrega).*
+Friendly, M. (2006). A brief history of data visualization. In C. Chen, W. Härdle, & A. Unwin (Eds.), *Handbook of computational statistics: Data visualization* (Vol. III). Springer-Verlag. http://datavis.ca/papers/hbook.pdf *(versión preprint, la que cita la guía; el año y las páginas de la versión finalmente publicada por Springer varían según la fuente: verificar antes de citarla en una entrega).*
 
-Tufte, E. R. (1983). *The visual display of quantitative information*. Cheshire, CT: Graphics Press.
+Tufte, E. R. (1983). *The visual display of quantitative information*. Graphics Press.
