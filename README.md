@@ -20,7 +20,7 @@ Ingeniero Mecánico · BI Analyst · Data Scientist en formación
 T1 ████████████████████ 100%  ✅ Completado
 T2 ████████████████████ 100%  ✅ Completado
 T3 ████████████████████ 100%  ✅ Completado (Semana 10/10)
-T4 ░░░░░░░░░░░░░░░░░░░░   0%  ⏳ Pendiente
+T4 ░░░░░░░░░░░░░░░░░░░░   0%  🔄 En curso (Semana 1/10)
 T5 ░░░░░░░░░░░░░░░░░░░░   0%  ⏳ Pendiente
 ──────────────────────────────
 Programa completo: ████████████░░░░░░░░ ~60% (30 de 50 semanas)
@@ -48,7 +48,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | **T1** | Mar – May 2026 | [Fundamentos de Programación (JS)](./T1-Fundamentos-Programacion/) | [Big Data y Datos Masivos](./T1-BigData-Datos-Masivos/) | ✅ Completado |
 | **T2** | Jun – Ago 2026 | [Análisis de Datos y Métodos Estadísticos](./T2-Analisis-Datos-Metodos-Estadisticos/) | [Bases de Datos y NoSQL](./T2-Bases-Datos-NoSQL/) | ✅ Completado |
 | **T3** | Sep – Nov 2026 | [Fundamentos de Machine Learning](./T3-Fundamentos-ML/) | [Minería de Datos](./T3-Mineria-Datos/) | ✅ Completado |
-| **T4** | Dic 2026 – Feb 2027 | Lenguaje R | Visualización de Datos | ⏳ Pendiente |
+| **T4** | Dic 2026 – Feb 2027 | [Descubrimiento de Conocimiento con Lenguaje R](./T4-Lenguaje-R/) | [Presentación y Visualización de Datos](./T4-Visualizacion-Datos/) | 🔄 En curso |
 | **T5** | Mar – Jun 2027 | Privacidad y Protección de Datos | Proyecto Integrador | ⏳ Pendiente |
 
 ---
@@ -72,6 +72,11 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+
+### T4
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 
 ### Experiencia previa
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -220,6 +225,50 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 
 ---
 
+## 📚 Trimestre 4 — Contenido 🔄 En curso
+
+### 7️⃣ [Descubrimiento de Conocimiento con Lenguaje R](./T4-Lenguaje-R/)
+
+| Unidad | Tema | Notebook |
+|---|---|---|
+| UD1 | R como herramienta para big data | [Ver](./T4-Lenguaje-R/notebooks/UD01-R-Herramienta-Big-Data.md) ✅ |
+| UD2 | Pre-procesamiento y procesamiento | ⏳ |
+| UD3 | Análisis de los datos | ⏳ |
+| UD4 | Ggplot2 como librería | ⏳ |
+| UD5 | Ejes | ⏳ |
+| UD6 | Títulos | ⏳ |
+| UD7 | Leyendas | ⏳ |
+| UD8 | Fondos y líneas de cuadrícula | ⏳ |
+| UD9 | Colores | ⏳ |
+| UD10 | Temas | ⏳ |
+| UD11 | Líneas | ⏳ |
+| UD12 | Coordenadas | ⏳ |
+
+**Actividades prácticas:** ⏳ pendientes (2)
+
+### 8️⃣ [Presentación y Visualización de Datos](./T4-Visualizacion-Datos/)
+
+| Unidad | Tema | Notebook |
+|---|---|---|
+| UD1 | Conceptos generales | [Ver](./T4-Visualizacion-Datos/notebooks/UD01-Conceptos-Generales.md) ✅ |
+| UD2 | Características de la visualización | ⏳ |
+| UD3 | Elementos gráficos I | ⏳ |
+| UD4 | Elementos gráficos II | ⏳ |
+| UD5 | Elementos gráficos III | ⏳ |
+| UD6 | Elementos gráficos IV | ⏳ |
+| UD7 | Análisis de datos | ⏳ |
+| UD8 | Herramientas para análisis de datos | ⏳ |
+| UD9 | Herramientas tecnológicas I | ⏳ |
+| UD10 | Herramientas tecnológicas II | ⏳ |
+
+**Foros:** ⏳ pendientes (2)
+
+**Código:** [Chartjunk vs gráfico claro](./T4-Visualizacion-Datos/codigo/chartjunk_vs_claro.py)
+
+**Actividades prácticas:** ⏳ pendientes (2)
+
+---
+
 ## 🗺️ Way of Work
 
 Checklists paso a paso, reutilizables cada vez que aplico un tipo de análisis recurrente — pensados para no partir de cero cada vez, sino seguir un proceso validado con literatura académica de respaldo. Desde la Unidad 3 en adelante, cada notebook de ADME incluye su propio Way of Work con ejemplo ilustrativo de negocio, además de una sección "Aplicación profesional" (para qué sirve, cómo usarlo, en qué casos) pensada como referencia rápida para trabajo real como Data Analyst / Data Scientist.
@@ -242,6 +291,8 @@ Checklists paso a paso, reutilizables cada vez que aplico un tipo de análisis r
 | Interpretar los resultados de un modelo (7 pasos: qué error cuesta → benchmark → medida → graficar → curva de aprendizaje → error aceptable con el negocio → validar en datos nuevos; código en Python probado) | Fundamentos de ML | [Ver dentro de UD10](./T3-Fundamentos-ML/notebooks/UD10-Interpretacion-Resultados.md#️-way-of-work--interpretar-los-resultados-de-un-modelo) |
 | Evaluar un clasificador (matriz de confusión → métricas → umbral y costo → ROC-AUC vs PR-AUC → buenas prácticas; código en Python probado) | Minería de Datos | [Ver dentro de UD08](./T3-Mineria-Datos/notebooks/UD08-Clasificacion.md#6-complemento-cómo-medir-un-clasificador--evaluar_clasificadorpy) |
 | Clustering — del dato al algoritmo (Playbook, 8 pasos: objetivo → preparar → explorar y graficar → diagnosticar forma → elegir candidatos → parámetros (k, ε) → validar → documentar; función en Python probada) | Minería de Datos | [Ver dentro de UD07](./T3-Mineria-Datos/notebooks/UD07-Clustering.md#7--playbook-de-los-datos-al-algoritmo) |
+| Exploración y regresión simple en R (7 pasos: importar y verificar → tipos y faltantes → resumir → graficar → relacionar → modelar → validar y comunicar; ejemplos numéricos verificados) | Lenguaje R | [Ver dentro de UD01](./T4-Lenguaje-R/notebooks/UD01-R-Herramienta-Big-Data.md#️-way-of-work--exploración-y-regresión-simple-en-r) |
+| Revisar un gráfico antes de publicarlo (7 pasos: decisión → datos y calidad → tipo de gráfico → ejes honestos → quitar chartjunk → ordenar y etiquetar → título y fuente; código en Python probado) | Visualización de Datos | [Ver dentro de UD01](./T4-Visualizacion-Datos/notebooks/UD01-Conceptos-Generales.md#️-way-of-work--revisar-un-gráfico-antes-de-publicarlo) |
 
 ---
 
