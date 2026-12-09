@@ -1,0 +1,72 @@
+# 📊 Descubrimiento de Conocimiento con Lenguaje R
+
+**Trimestre 4 — Universidad DaVinci**
+📅 Diciembre 2026 – Febrero 2027 | 10 semanas | 12 Unidades Didácticas
+
+---
+
+## 📋 Descripción
+
+Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimiento de conocimiento: desde su uso con datos masivos (incluida su integración con Hadoop) y el pre-procesamiento, hasta el análisis de los datos y la construcción de gráficos con ggplot2 (ejes, títulos, leyendas, fondos, colores, temas, líneas y coordenadas).
+
+---
+
+## 🗺️ Temario
+
+| Unidad | Tema | Notebook | Semana |
+|---|---|---|---|
+| UD1 | R como herramienta para big data | [Ver](./notebooks/UD01-R-Herramienta-Big-Data.md) ✅ | S1 |
+| UD2 | Pre-procesamiento y procesamiento | ⏳ Pendiente | S2 |
+| UD3 | Análisis de los datos | ⏳ Pendiente | S3 |
+| UD4 | Ggplot2 como librería | ⏳ Pendiente | S4 |
+| UD5 | Ejes | ⏳ Pendiente | S5 |
+| UD6 | Títulos | ⏳ Pendiente | S6 |
+| UD7 | Leyendas | ⏳ Pendiente | S7 |
+| UD8 | Fondos y líneas de cuadrícula | ⏳ Pendiente | S8 |
+| UD9 | Colores | ⏳ Pendiente | S9 |
+| UD10 | Temas | ⏳ Pendiente | S10 |
+| UD11 | Líneas | ⏳ Pendiente | S10 |
+| UD12 | Coordenadas | ⏳ Pendiente | S10 |
+
+> ℹ️ El temario del campus tiene **12 unidades** (UD1–UD12). La distribución por semana es la planeada en mi cronograma; las unidades UD10–UD12 se agrupan en la semana 10.
+
+---
+
+## 🛠️ Actividades Prácticas
+
+| Actividad | Cubre | Semana (tentativa) | Archivo |
+|---|---|---|---|
+| Actividad Práctica 1 | por confirmar | S5 | ⏳ Pendiente |
+| Actividad Práctica 2 | por confirmar | S9 | ⏳ Pendiente |
+
+> ⚠️ La asignatura no tiene foros de discusión. Las semanas de las actividades y del examen son **tentativas**: se confirman en el campus.
+
+---
+
+## 💻 Código y Way of Work
+
+| Recurso | Descripción |
+|---|---|
+| [Exploración y regresión simple en R](./notebooks/UD01-R-Herramienta-Big-Data.md#️-way-of-work--exploración-y-regresión-simple-en-r) | 7 pasos: importar y verificar → tipos y faltantes → resumir → graficar → relacionar → modelar → validar y comunicar |
+| [Equivalencias R · SQL · DAX](./notebooks/UD01-R-Herramienta-Big-Data.md#12-aplicación-en-bi-r-frente-a-sql-y-dax) | Tabla de traducción de tareas frecuentes para análisis de BI |
+
+> ℹ️ El código R de los notebooks se escribe y revisa aquí, pero **se ejecuta en RStudio**; las cifras de los ejemplos numéricos de UD1 se verificaron replicándolas en Python.
+
+---
+
+## 📊 Evaluación
+
+| Componente | Peso |
+|---|---|
+| Autoevaluaciones (12) | 30% |
+| Actividades prácticas (2) | 40% |
+| Examen Final | 30% |
+
+*Pesos tomados de mi cronograma del trimestre; confirmar en el campus.*
+
+---
+
+## 🛠️ Stack utilizado
+
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apache&logoColor=black)
