@@ -1,0 +1,77 @@
+# 🎨 Presentación y Visualización de Datos
+
+**Trimestre 4 — Universidad DaVinci**
+📅 Diciembre 2026 – Febrero 2027 | 10 semanas | 10 Unidades Didácticas
+
+---
+
+## 📋 Descripción
+
+Asignatura enfocada en los conceptos, las características y los elementos gráficos de la visualización de datos (tablas, barras, líneas, circulares, dispersión, burbujas, mapas, treemaps, infografías), el análisis de datos y las herramientas tecnológicas para analizarlos y presentarlos.
+
+---
+
+## 🗺️ Temario
+
+| Unidad | Tema | Notebook | Semana |
+|---|---|---|---|
+| UD1 | Conceptos generales | [Ver](./notebooks/UD01-Conceptos-Generales.md) ✅ | S1 |
+| UD2 | Características de la visualización | ⏳ Pendiente | S2 |
+| UD3 | Elementos gráficos I | ⏳ Pendiente | S3 |
+| UD4 | Elementos gráficos II | ⏳ Pendiente | S4 |
+| UD5 | Elementos gráficos III | ⏳ Pendiente | S5 |
+| UD6 | Elementos gráficos IV | ⏳ Pendiente | S6 |
+| UD7 | Análisis de datos | ⏳ Pendiente | S7 |
+| UD8 | Herramientas para análisis de datos | ⏳ Pendiente | S8 |
+| UD9 | Herramientas tecnológicas I | ⏳ Pendiente | S9 |
+| UD10 | Herramientas tecnológicas II | ⏳ Pendiente | S10 |
+
+---
+
+## 📝 Foros Académicos
+
+| Foro | Tema | Semana (tentativa) | Archivo |
+|---|---|---|---|
+| Foro 1 | por confirmar | S2 | ⏳ Pendiente |
+| Foro 2 | por confirmar | S9 | ⏳ Pendiente |
+
+---
+
+## 🛠️ Actividades Prácticas
+
+| Actividad | Cubre | Semana (tentativa) | Archivo |
+|---|---|---|---|
+| Actividad Práctica 1 | por confirmar | S6 | ⏳ Pendiente |
+| Actividad Práctica 2 | por confirmar | S8 | ⏳ Pendiente |
+
+> ⚠️ Las semanas de foros, actividades y examen son **tentativas**: se confirman en el campus.
+
+---
+
+## 💻 Código y Way of Work
+
+| Recurso | Descripción |
+|---|---|
+| [Revisar un gráfico antes de publicarlo](./notebooks/UD01-Conceptos-Generales.md#️-way-of-work--revisar-un-gráfico-antes-de-publicarlo) | 7 pasos: decisión → datos y calidad → tipo de gráfico → ejes honestos → quitar chartjunk → ordenar y etiquetar → título y fuente |
+| [`chartjunk_vs_claro.py`](./codigo/chartjunk_vs_claro.py) | Genera con datos inventados la comparación pastel con chartjunk vs barras ordenadas, y eje truncado vs eje desde cero |
+| [Figura: chartjunk vs claro](./img/chartjunk_vs_claro.png) · [Figura: eje truncado vs cero](./img/eje_truncado_vs_cero.png) | Resultado del script |
+
+---
+
+## 📊 Evaluación
+
+| Componente | Peso |
+|---|---|
+| Autoevaluaciones (10) | 15% |
+| Foros de discusión (2) | 20% |
+| Actividad integradora (2 prácticas) | 40% |
+| Examen Final | 25% |
+
+*Pesos tomados de mi cronograma del trimestre; confirmar en el campus.*
+
+---
+
+## 🛠️ Stack utilizado
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
