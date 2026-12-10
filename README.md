@@ -20,7 +20,7 @@ Ingeniero Mecánico · BI Analyst · Data Scientist en formación
 T1 ████████████████████ 100%  ✅ Completado
 T2 ████████████████████ 100%  ✅ Completado
 T3 ████████████████████ 100%  ✅ Completado (Semana 10/10)
-T4 ░░░░░░░░░░░░░░░░░░░░   0%  🔄 En curso (Semana 1/10)
+T4 ░░░░░░░░░░░░░░░░░░░░   0%  🔄 En curso (Semana 2/10)
 T5 ░░░░░░░░░░░░░░░░░░░░   0%  ⏳ Pendiente
 ──────────────────────────────
 Programa completo: ████████████░░░░░░░░ ~60% (30 de 50 semanas)
@@ -232,7 +232,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | Unidad | Tema | Notebook |
 |---|---|---|
 | UD1 | R como herramienta para big data | [Ver](./T4-Lenguaje-R/notebooks/UD01-R-Herramienta-Big-Data.md) ✅ |
-| UD2 | Pre-procesamiento y procesamiento | ⏳ |
+| UD2 | Pre-procesamiento y procesamiento | [Ver](./T4-Lenguaje-R/notebooks/UD02-Pre-procesamiento-Procesamiento.md) ✅ |
 | UD3 | Análisis de los datos | ⏳ |
 | UD4 | Ggplot2 como librería | ⏳ |
 | UD5 | Ejes | ⏳ |
@@ -251,7 +251,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | Unidad | Tema | Notebook |
 |---|---|---|
 | UD1 | Conceptos generales | [Ver](./T4-Visualizacion-Datos/notebooks/UD01-Conceptos-Generales.md) ✅ |
-| UD2 | Características de la visualización | ⏳ |
+| UD2 | Características de la visualización | [Ver](./T4-Visualizacion-Datos/notebooks/UD02-Caracteristicas-Visualizacion.md) ✅ |
 | UD3 | Elementos gráficos I | ⏳ |
 | UD4 | Elementos gráficos II | ⏳ |
 | UD5 | Elementos gráficos III | ⏳ |
@@ -263,7 +263,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 
 **Foros:** ⏳ pendientes (2)
 
-**Código:** [Chartjunk vs gráfico claro](./T4-Visualizacion-Datos/codigo/chartjunk_vs_claro.py)
+**Código:** [Chartjunk vs gráfico claro](./T4-Visualizacion-Datos/codigo/chartjunk_vs_claro.py) · [Explorar vs comunicar](./T4-Visualizacion-Datos/codigo/explorar_vs_comunicar.py)
 
 **Actividades prácticas:** ⏳ pendientes (2)
 
@@ -293,6 +293,8 @@ Checklists paso a paso, reutilizables cada vez que aplico un tipo de análisis r
 | Clustering — del dato al algoritmo (Playbook, 8 pasos: objetivo → preparar → explorar y graficar → diagnosticar forma → elegir candidatos → parámetros (k, ε) → validar → documentar; función en Python probada) | Minería de Datos | [Ver dentro de UD07](./T3-Mineria-Datos/notebooks/UD07-Clustering.md#7--playbook-de-los-datos-al-algoritmo) |
 | Exploración y regresión simple en R (7 pasos: importar y verificar → tipos y faltantes → resumir → graficar → relacionar → modelar → validar y comunicar; ejemplos numéricos verificados) | Lenguaje R | [Ver dentro de UD01](./T4-Lenguaje-R/notebooks/UD01-R-Herramienta-Big-Data.md#️-way-of-work--exploración-y-regresión-simple-en-r) |
 | Revisar un gráfico antes de publicarlo (7 pasos: decisión → datos y calidad → tipo de gráfico → ejes honestos → quitar chartjunk → ordenar y etiquetar → título y fuente; código en Python probado) | Visualización de Datos | [Ver dentro de UD01](./T4-Visualizacion-Datos/notebooks/UD01-Conceptos-Generales.md#️-way-of-work--revisar-un-gráfico-antes-de-publicarlo) |
+| Limpiar y comparar dos grupos en R (7 pasos: pregunta H0/H1/α → importar y revisar → limpiar → describir y graficar → verificar supuestos → contrastar → interpretar; cifras verificadas) | Lenguaje R | [Ver dentro de UD02](./T4-Lenguaje-R/notebooks/UD02-Pre-procesamiento-Procesamiento.md#️-way-of-work--limpiar-y-comparar-dos-grupos-en-r) |
+| Elegir el gráfico según el objetivo y el mensaje (7 pasos: objetivo → audiencia y decisión → mensaje → tipo de resultado → precisión → sencillez y relevancia → interactividad y contexto; código en Python probado) | Visualización de Datos | [Ver dentro de UD02](./T4-Visualizacion-Datos/notebooks/UD02-Caracteristicas-Visualizacion.md#️-way-of-work--elegir-el-gráfico-según-el-objetivo-y-el-mensaje) |
 
 ---
 
