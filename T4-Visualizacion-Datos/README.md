@@ -16,7 +16,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | Unidad | Tema | Notebook | Semana |
 |---|---|---|---|
 | UD1 | Conceptos generales | [Ver](./notebooks/UD01-Conceptos-Generales.md) ✅ | S1 |
-| UD2 | Características de la visualización | ⏳ Pendiente | S2 |
+| UD2 | Características de la visualización | [Ver](./notebooks/UD02-Caracteristicas-Visualizacion.md) ✅ | S2 |
 | UD3 | Elementos gráficos I | ⏳ Pendiente | S3 |
 | UD4 | Elementos gráficos II | ⏳ Pendiente | S4 |
 | UD5 | Elementos gráficos III | ⏳ Pendiente | S5 |
@@ -53,6 +53,9 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | Recurso | Descripción |
 |---|---|
 | [Revisar un gráfico antes de publicarlo](./notebooks/UD01-Conceptos-Generales.md#️-way-of-work--revisar-un-gráfico-antes-de-publicarlo) | 7 pasos: decisión → datos y calidad → tipo de gráfico → ejes honestos → quitar chartjunk → ordenar y etiquetar → título y fuente |
+| [Elegir el gráfico según el objetivo y el mensaje](./notebooks/UD02-Caracteristicas-Visualizacion.md#️-way-of-work--elegir-el-gráfico-según-el-objetivo-y-el-mensaje) | 7 pasos: objetivo → audiencia y decisión → mensaje → tipo de resultado → precisión → sencillez y relevancia → interactividad y contexto |
+| [`explorar_vs_comunicar.py`](./codigo/explorar_vs_comunicar.py) | Genera con datos inventados el contraste explorar vs comunicar y barras vs pastel |
+| [Figura: explorar vs comunicar](./img/explorar_vs_comunicar.png) · [Figura: barras vs pastel](./img/barras_vs_pastel.png) | Resultado del script |
 | [`chartjunk_vs_claro.py`](./codigo/chartjunk_vs_claro.py) | Genera con datos inventados la comparación pastel con chartjunk vs barras ordenadas, y eje truncado vs eje desde cero |
 | [Figura: chartjunk vs claro](./img/chartjunk_vs_claro.png) · [Figura: eje truncado vs cero](./img/eje_truncado_vs_cero.png) | Resultado del script |
 
