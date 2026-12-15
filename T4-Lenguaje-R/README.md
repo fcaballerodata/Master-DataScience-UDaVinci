@@ -17,7 +17,7 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 |---|---|---|---|
 | UD1 | R como herramienta para big data | [Ver](./notebooks/UD01-R-Herramienta-Big-Data.md) ✅ | S1 |
 | UD2 | Pre-procesamiento y procesamiento | [Ver](./notebooks/UD02-Pre-procesamiento-Procesamiento.md) ✅ | S2 |
-| UD3 | Análisis de los datos | ⏳ Pendiente | S3 |
+| UD3 | Análisis de los datos | [Ver](./notebooks/UD03-Analisis-Datos.md) ✅ | S3 |
 | UD4 | Ggplot2 como librería | ⏳ Pendiente | S4 |
 | UD5 | Ejes | ⏳ Pendiente | S5 |
 | UD6 | Títulos | ⏳ Pendiente | S6 |
@@ -49,10 +49,12 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 |---|---|
 | [Exploración y regresión simple en R](./notebooks/UD01-R-Herramienta-Big-Data.md#️-way-of-work--exploración-y-regresión-simple-en-r) | 7 pasos: importar y verificar → tipos y faltantes → resumir → graficar → relacionar → modelar → validar y comunicar |
 | [Limpiar y comparar dos grupos en R](./notebooks/UD02-Pre-procesamiento-Procesamiento.md#️-way-of-work--limpiar-y-comparar-dos-grupos-en-r) | 7 pasos: pregunta (H0/H1/α) → importar y revisar → limpiar → describir y graficar → verificar supuestos → contrastar → interpretar |
+| [De relaciones a comunidades y a una figura](./notebooks/UD03-Analisis-Datos.md#️-way-of-work--de-relaciones-a-comunidades-y-a-una-figura) | 7 pasos: pregunta → aristas → construir y revisar → métricas → comunidades → comparar algoritmos → presentar |
+| [`red_toy_comunidades.py`](./codigo/red_toy_comunidades.py) · [Figura](./img/red_comunidades.png) | Réplica en Python de la red de juguete de UD3 (verifica cifras y dibuja la red por comunidades) |
 | [Equivalencias R · SQL · DAX](./notebooks/UD01-R-Herramienta-Big-Data.md#12-aplicación-en-bi-r-frente-a-sql-y-dax) | Tabla de traducción de tareas frecuentes para análisis de BI |
 | [Equivalencias de limpieza y estadística (R · SQL · DAX)](./notebooks/UD02-Pre-procesamiento-Procesamiento.md#7-equivalencias-r--sql--dax-complemento) | Limpieza, muestreo, medias y tendencia en las tres herramientas |
 
-> ℹ️ El código R de los notebooks se escribe y revisa aquí, pero **se ejecuta en RStudio**; las cifras de los ejemplos numéricos de UD1 y UD2 se verificaron replicándolas en Python.
+> ℹ️ El código R de los notebooks se escribe y revisa aquí, pero **se ejecuta en RStudio**; las cifras de los ejemplos numéricos de UD1, UD2 y UD3 se verificaron replicándolas en Python.
 
 ---
 
