@@ -17,7 +17,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 |---|---|---|---|
 | UD1 | Conceptos generales | [Ver](./notebooks/UD01-Conceptos-Generales.md) ✅ | S1 |
 | UD2 | Características de la visualización | [Ver](./notebooks/UD02-Caracteristicas-Visualizacion.md) ✅ | S2 |
-| UD3 | Elementos gráficos I | ⏳ Pendiente | S3 |
+| UD3 | Elementos gráficos I | [Ver](./notebooks/UD03-Elementos-Graficos-I.md) ✅ | S3 |
 | UD4 | Elementos gráficos II | ⏳ Pendiente | S4 |
 | UD5 | Elementos gráficos III | ⏳ Pendiente | S5 |
 | UD6 | Elementos gráficos IV | ⏳ Pendiente | S6 |
@@ -54,6 +54,9 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 |---|---|
 | [Revisar un gráfico antes de publicarlo](./notebooks/UD01-Conceptos-Generales.md#️-way-of-work--revisar-un-gráfico-antes-de-publicarlo) | 7 pasos: decisión → datos y calidad → tipo de gráfico → ejes honestos → quitar chartjunk → ordenar y etiquetar → título y fuente |
 | [Elegir el gráfico según el objetivo y el mensaje](./notebooks/UD02-Caracteristicas-Visualizacion.md#️-way-of-work--elegir-el-gráfico-según-el-objetivo-y-el-mensaje) | 7 pasos: objetivo → audiencia y decisión → mensaje → tipo de resultado → precisión → sencillez y relevancia → interactividad y contexto |
+| [Graficar antes de resumir (dos variables)](./notebooks/UD03-Elementos-Graficos-I.md#️-way-of-work--graficar-antes-de-resumir-dos-variables) | 7 pasos: pregunta → dispersión → revisar la forma → resumir → revisar atípicos → elegir el elemento → comunicar |
+| [`anscombe_y_apiladas.py`](./codigo/anscombe_y_apiladas.py) | Genera el cuarteto de Anscombe y el contraste líneas vs áreas apiladas (datos inventados) |
+| [Figura: Anscombe](./img/anscombe.png) · [Figura: líneas vs áreas apiladas](./img/lineas_vs_areas_apiladas.png) | Resultado del script |
 | [`explorar_vs_comunicar.py`](./codigo/explorar_vs_comunicar.py) | Genera con datos inventados el contraste explorar vs comunicar y barras vs pastel |
 | [Figura: explorar vs comunicar](./img/explorar_vs_comunicar.png) · [Figura: barras vs pastel](./img/barras_vs_pastel.png) | Resultado del script |
 | [`chartjunk_vs_claro.py`](./codigo/chartjunk_vs_claro.py) | Genera con datos inventados la comparación pastel con chartjunk vs barras ordenadas, y eje truncado vs eje desde cero |
