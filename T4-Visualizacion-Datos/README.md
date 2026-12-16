@@ -18,7 +18,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | UD1 | Conceptos generales | [Ver](./notebooks/UD01-Conceptos-Generales.md) ✅ | S1 |
 | UD2 | Características de la visualización | [Ver](./notebooks/UD02-Caracteristicas-Visualizacion.md) ✅ | S2 |
 | UD3 | Elementos gráficos I | [Ver](./notebooks/UD03-Elementos-Graficos-I.md) ✅ | S3 |
-| UD4 | Elementos gráficos II | ⏳ Pendiente | S4 |
+| UD4 | Elementos gráficos II | [Ver](./notebooks/UD04-Elementos-Graficos-II.md) ✅ | S4 |
 | UD5 | Elementos gráficos III | ⏳ Pendiente | S5 |
 | UD6 | Elementos gráficos IV | ⏳ Pendiente | S6 |
 | UD7 | Análisis de datos | ⏳ Pendiente | S7 |
@@ -32,7 +32,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 
 | Foro | Tema | Semana (tentativa) | Archivo |
 |---|---|---|---|
-| Foro 1 | por confirmar | S2 | ⏳ Pendiente |
+| Foro 1 | Foro 1 - Htas Tecnologícas 1 | S4 | [Ver](./foros/Foro1-Herramientas-Tecnologicas.md) ✅ |
 | Foro 2 | por confirmar | S9 | ⏳ Pendiente |
 
 ---
@@ -57,6 +57,9 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | [Graficar antes de resumir (dos variables)](./notebooks/UD03-Elementos-Graficos-I.md#️-way-of-work--graficar-antes-de-resumir-dos-variables) | 7 pasos: pregunta → dispersión → revisar la forma → resumir → revisar atípicos → elegir el elemento → comunicar |
 | [`anscombe_y_apiladas.py`](./codigo/anscombe_y_apiladas.py) | Genera el cuarteto de Anscombe y el contraste líneas vs áreas apiladas (datos inventados) |
 | [Figura: Anscombe](./img/anscombe.png) · [Figura: líneas vs áreas apiladas](./img/lineas_vs_areas_apiladas.png) | Resultado del script |
+| [Elegir y revisar un gráfico específico (histograma, bala o mapa)](./notebooks/UD04-Elementos-Graficos-II.md#️-way-of-work--elegir-y-revisar-un-gráfico-específico-histograma-bala-o-mapa) | 7 pasos: pregunta → tipo de variable → dato correcto → parámetros → escala honesta → contexto → revisar |
+| [`histograma_y_bala.py`](./codigo/histograma_y_bala.py) | Genera con datos inventados el histograma con distinto número de clases y un gráfico de bala |
+| [Figura: histograma por clases](./img/histograma_clases.png) · [Figura: gráfico de bala](./img/grafico_bala.png) | Resultado del script |
 | [`explorar_vs_comunicar.py`](./codigo/explorar_vs_comunicar.py) | Genera con datos inventados el contraste explorar vs comunicar y barras vs pastel |
 | [Figura: explorar vs comunicar](./img/explorar_vs_comunicar.png) · [Figura: barras vs pastel](./img/barras_vs_pastel.png) | Resultado del script |
 | [`chartjunk_vs_claro.py`](./codigo/chartjunk_vs_claro.py) | Genera con datos inventados la comparación pastel con chartjunk vs barras ordenadas, y eje truncado vs eje desde cero |
