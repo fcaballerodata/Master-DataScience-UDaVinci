@@ -19,7 +19,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | UD2 | Características de la visualización | [Ver](./notebooks/UD02-Caracteristicas-Visualizacion.md) ✅ | S2 |
 | UD3 | Elementos gráficos I | [Ver](./notebooks/UD03-Elementos-Graficos-I.md) ✅ | S3 |
 | UD4 | Elementos gráficos II | [Ver](./notebooks/UD04-Elementos-Graficos-II.md) ✅ | S4 |
-| UD5 | Elementos gráficos III | ⏳ Pendiente | S5 |
+| UD5 | Elementos gráficos III | [Ver](./notebooks/UD05-Elementos-Graficos-III.md) ✅ | S5 |
 | UD6 | Elementos gráficos IV | ⏳ Pendiente | S6 |
 | UD7 | Análisis de datos | ⏳ Pendiente | S7 |
 | UD8 | Herramientas para análisis de datos | ⏳ Pendiente | S8 |
@@ -41,7 +41,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 
 | Actividad | Cubre | Semana (tentativa) | Archivo |
 |---|---|---|---|
-| Actividad Práctica 1 | por confirmar | S6 | ⏳ Pendiente |
+| Actividad Práctica 1 | La visualización de datos (presentación e infografía) | S5 | [Ver](./actividades/Actividad-Practica-1-Visualizacion-de-Datos.md) ✅ |
 | Actividad Práctica 2 | por confirmar | S8 | ⏳ Pendiente |
 
 > ⚠️ Las semanas de foros, actividades y examen son **tentativas**: se confirman en el campus.
@@ -62,6 +62,9 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | [Figura: histograma por clases](./img/histograma_clases.png) · [Figura: gráfico de bala](./img/grafico_bala.png) | Resultado del script |
 | [`explorar_vs_comunicar.py`](./codigo/explorar_vs_comunicar.py) | Genera con datos inventados el contraste explorar vs comunicar y barras vs pastel |
 | [Figura: explorar vs comunicar](./img/explorar_vs_comunicar.png) · [Figura: barras vs pastel](./img/barras_vs_pastel.png) | Resultado del script |
+| [Elegir y calibrar un gráfico alternativo (calor, resaltado, árbol o velas)](./notebooks/UD05-Elementos-Graficos-III.md#️-way-of-work--elegir-y-calibrar-un-gráfico-alternativo-calor-resaltado-árbol-o-velas) | 7 pasos: pregunta → ¿necesito el número? → escala de color → aclarar qué árbol → comparar áreas con cuidado → velas: describir, no predecir → contexto |
+| [`elementos_graficos_iii.py`](./codigo/elementos_graficos_iii.py) | Genera con datos inventados el mapa de calor, la tabla de resaltado, el treemap y las velas, y verifica las cifras del árbol de probabilidad |
+| [Figura: mapa de calor](./img/mapa_calor_pedidos.png) · [Figura: tabla de resaltado](./img/tabla_resaltado.png) · [Figura: treemap](./img/treemap_categorias.png) · [Figura: velas](./img/velas_insumo.png) | Resultado del script |
 | [`chartjunk_vs_claro.py`](./codigo/chartjunk_vs_claro.py) | Genera con datos inventados la comparación pastel con chartjunk vs barras ordenadas, y eje truncado vs eje desde cero |
 | [Figura: chartjunk vs claro](./img/chartjunk_vs_claro.png) · [Figura: eje truncado vs cero](./img/eje_truncado_vs_cero.png) | Resultado del script |
 

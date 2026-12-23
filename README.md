@@ -14,16 +14,16 @@ Ingeniero Mecánico · BI Analyst · Data Scientist en formación
 
 ## 📈 Progreso general del programa
 
-![Progreso](https://img.shields.io/badge/Progreso%20del%20programa-68%25-2DD4BF?style=for-the-badge)
+![Progreso](https://img.shields.io/badge/Progreso%20del%20programa-70%25-2DD4BF?style=for-the-badge)
 
 ```
 T1 ████████████████████ 100%  ✅ Completado
 T2 ████████████████████ 100%  ✅ Completado
 T3 ████████████████████ 100%  ✅ Completado (Semana 10/10)
-T4 ████████░░░░░░░░░░░░  40%  🔄 En curso (Semana 4/10)
+T4 ██████████░░░░░░░░░░  50%  🔄 En curso (Semana 5/10)
 T5 ░░░░░░░░░░░░░░░░░░░░   0%  ⏳ Pendiente
 ──────────────────────────────
-Programa completo: ██████████████░░░░░░ ~68% (34 de 50 semanas)
+Programa completo: ██████████████░░░░░░ ~70% (35 de 50 semanas)
 ```
 
 ---
@@ -235,7 +235,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | UD2 | Pre-procesamiento y procesamiento | [Ver](./T4-Lenguaje-R/notebooks/UD02-Pre-procesamiento-Procesamiento.md) ✅ |
 | UD3 | Análisis de los datos | [Ver](./T4-Lenguaje-R/notebooks/UD03-Analisis-Datos.md) ✅ |
 | UD4 | Ggplot2 como librería | [Ver](./T4-Lenguaje-R/notebooks/UD04-Ggplot2-Libreria.md) ✅ |
-| UD5 | Ejes | ⏳ |
+| UD5 | Ejes | [Ver](./T4-Lenguaje-R/notebooks/UD05-Ejes.md) ✅ |
 | UD6 | Títulos | ⏳ |
 | UD7 | Leyendas | ⏳ |
 | UD8 | Fondos y líneas de cuadrícula | ⏳ |
@@ -244,7 +244,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | UD11 | Líneas | ⏳ |
 | UD12 | Coordenadas | ⏳ |
 
-**Actividades prácticas:** ⏳ pendientes (2)
+**Actividades prácticas:** [Actividad Práctica 1 — R como herramienta Big Data](./T4-Lenguaje-R/actividades/Actividad-Practica-1-R-Herramienta-Big-Data.md) ✅ · ⏳ pendiente (1)
 
 ### 8️⃣ [Presentación y Visualización de Datos](./T4-Visualizacion-Datos/)
 
@@ -254,7 +254,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | UD2 | Características de la visualización | [Ver](./T4-Visualizacion-Datos/notebooks/UD02-Caracteristicas-Visualizacion.md) ✅ |
 | UD3 | Elementos gráficos I | [Ver](./T4-Visualizacion-Datos/notebooks/UD03-Elementos-Graficos-I.md) ✅ |
 | UD4 | Elementos gráficos II | [Ver](./T4-Visualizacion-Datos/notebooks/UD04-Elementos-Graficos-II.md) ✅ |
-| UD5 | Elementos gráficos III | ⏳ |
+| UD5 | Elementos gráficos III | [Ver](./T4-Visualizacion-Datos/notebooks/UD05-Elementos-Graficos-III.md) ✅ |
 | UD6 | Elementos gráficos IV | ⏳ |
 | UD7 | Análisis de datos | ⏳ |
 | UD8 | Herramientas para análisis de datos | ⏳ |
@@ -263,9 +263,9 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 
 **Foros:** [Foro 1 - Htas Tecnologícas 1](./T4-Visualizacion-Datos/foros/Foro1-Herramientas-Tecnologicas.md) ✅ · ⏳ pendiente (1)
 
-**Código:** [Chartjunk vs gráfico claro](./T4-Visualizacion-Datos/codigo/chartjunk_vs_claro.py) · [Explorar vs comunicar](./T4-Visualizacion-Datos/codigo/explorar_vs_comunicar.py) · [Anscombe y áreas apiladas](./T4-Visualizacion-Datos/codigo/anscombe_y_apiladas.py) · [Histograma y bala](./T4-Visualizacion-Datos/codigo/histograma_y_bala.py)
+**Código:** [Chartjunk vs gráfico claro](./T4-Visualizacion-Datos/codigo/chartjunk_vs_claro.py) · [Explorar vs comunicar](./T4-Visualizacion-Datos/codigo/explorar_vs_comunicar.py) · [Anscombe y áreas apiladas](./T4-Visualizacion-Datos/codigo/anscombe_y_apiladas.py) · [Histograma y bala](./T4-Visualizacion-Datos/codigo/histograma_y_bala.py) · [Mapa de calor, resaltado, treemap y velas](./T4-Visualizacion-Datos/codigo/elementos_graficos_iii.py)
 
-**Actividades prácticas:** ⏳ pendientes (2)
+**Actividades prácticas:** [Actividad Práctica 1 — La visualización de datos](./T4-Visualizacion-Datos/actividades/Actividad-Practica-1-Visualizacion-de-Datos.md) ✅ · ⏳ pendiente (1)
 
 ---
 
@@ -299,6 +299,8 @@ Checklists paso a paso, reutilizables cada vez que aplico un tipo de análisis r
 | Graficar antes de resumir (7 pasos: pregunta → dispersión → revisar la forma → resumir → revisar atípicos → elegir el elemento → comunicar; Anscombe verificado) | Visualización de Datos | [Ver dentro de UD03](./T4-Visualizacion-Datos/notebooks/UD03-Elementos-Graficos-I.md#️-way-of-work--graficar-antes-de-resumir-dos-variables) |
 | Construir un gráfico por capas y llevarlo a un informe (7 pasos: pregunta → datos ordenados → capa base → geometría → mapear vs fijar → refinar → reproducir; código R sin ejecutar) | Lenguaje R | [Ver dentro de UD04](./T4-Lenguaje-R/notebooks/UD04-Ggplot2-Libreria.md#️-way-of-work--construir-un-gráfico-por-capas-y-llevarlo-a-un-informe-ggplot2) |
 | Elegir y revisar un gráfico específico (7 pasos: pregunta → tipo de variable → dato correcto → parámetros → escala honesta → contexto → revisar; código en Python probado) | Visualización de Datos | [Ver dentro de UD04](./T4-Visualizacion-Datos/notebooks/UD04-Elementos-Graficos-II.md#️-way-of-work--elegir-y-revisar-un-gráfico-específico-histograma-bala-o-mapa) |
+| Dar a un gráfico ejes honestos y legibles (7 pasos: qué mide cada eje → tipo de gráfico y origen → acercar sin perder datos → etiquetas legibles → espacio y estética → formato de etiquetas → revisar; réplica en Python verificada, código R sin ejecutar) | Lenguaje R | [Ver dentro de UD05](./T4-Lenguaje-R/notebooks/UD05-Ejes.md#️-way-of-work--dar-a-un-gráfico-ejes-honestos-y-legibles-ggplot2) |
+| Elegir y calibrar un gráfico alternativo (7 pasos: pregunta → ¿necesito el número? → escala de color → aclarar qué árbol → comparar áreas con cuidado → velas: describir, no predecir → contexto; código en Python probado) | Visualización de Datos | [Ver dentro de UD05](./T4-Visualizacion-Datos/notebooks/UD05-Elementos-Graficos-III.md#️-way-of-work--elegir-y-calibrar-un-gráfico-alternativo-calor-resaltado-árbol-o-velas) |
 
 ---
 

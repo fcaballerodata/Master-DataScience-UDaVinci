@@ -19,7 +19,7 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | UD2 | Pre-procesamiento y procesamiento | [Ver](./notebooks/UD02-Pre-procesamiento-Procesamiento.md) ✅ | S2 |
 | UD3 | Análisis de los datos | [Ver](./notebooks/UD03-Analisis-Datos.md) ✅ | S3 |
 | UD4 | Ggplot2 como librería | [Ver](./notebooks/UD04-Ggplot2-Libreria.md) ✅ | S4 |
-| UD5 | Ejes | ⏳ Pendiente | S5 |
+| UD5 | Ejes | [Ver](./notebooks/UD05-Ejes.md) ✅ | S5 |
 | UD6 | Títulos | ⏳ Pendiente | S6 |
 | UD7 | Leyendas | ⏳ Pendiente | S7 |
 | UD8 | Fondos y líneas de cuadrícula | ⏳ Pendiente | S8 |
@@ -36,7 +36,7 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 
 | Actividad | Cubre | Semana (tentativa) | Archivo |
 |---|---|---|---|
-| Actividad Práctica 1 | por confirmar | S5 | ⏳ Pendiente |
+| Actividad Práctica 1 | R como herramienta Big Data (tema de la Unidad 1) | S5 | [Ver](./actividades/Actividad-Practica-1-R-Herramienta-Big-Data.md) ✅ |
 | Actividad Práctica 2 | por confirmar | S9 | ⏳ Pendiente |
 
 > ⚠️ La asignatura no tiene foros de discusión. Las semanas de las actividades y del examen son **tentativas**: se confirman en el campus.
@@ -51,12 +51,15 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | [Limpiar y comparar dos grupos en R](./notebooks/UD02-Pre-procesamiento-Procesamiento.md#️-way-of-work--limpiar-y-comparar-dos-grupos-en-r) | 7 pasos: pregunta (H0/H1/α) → importar y revisar → limpiar → describir y graficar → verificar supuestos → contrastar → interpretar |
 | [De relaciones a comunidades y a una figura](./notebooks/UD03-Analisis-Datos.md#️-way-of-work--de-relaciones-a-comunidades-y-a-una-figura) | 7 pasos: pregunta → aristas → construir y revisar → métricas → comunidades → comparar algoritmos → presentar |
 | [Construir un gráfico por capas y llevarlo a un informe (ggplot2)](./notebooks/UD04-Ggplot2-Libreria.md#️-way-of-work--construir-un-gráfico-por-capas-y-llevarlo-a-un-informe-ggplot2) | 7 pasos: pregunta → datos ordenados → capa base → geometría → mapear vs fijar → refinar → reproducir (Quarto o Shiny) |
+| [Dar a un gráfico ejes honestos y legibles (ggplot2)](./notebooks/UD05-Ejes.md#️-way-of-work--dar-a-un-gráfico-ejes-honestos-y-legibles-ggplot2) | 7 pasos: qué mide cada eje → tipo de gráfico y origen → acercar sin perder datos → etiquetas legibles → espacio y estética → formato de etiquetas → revisar |
 | [`ggplot_capas.R`](./codigo/ggplot_capas.R) | Ejemplos de capas con `mtcars` (**no ejecutado**: correr en RStudio) |
 | [`red_toy_comunidades.py`](./codigo/red_toy_comunidades.py) · [Figura](./img/red_comunidades.png) | Réplica en Python de la red de juguete de UD3 (verifica cifras y dibuja la red por comunidades) |
+| [`ejes_ggplot.R`](./codigo/ejes_ggplot.R) | Ejemplos de ejes con `airquality` (**no ejecutado**: correr en RStudio) |
+| [`ejes_limits_vs_zoom.py`](./codigo/ejes_limits_vs_zoom.py) · [Figura](./img/limits_vs_zoom.png) | Réplica en Python (datos inventados) de la diferencia entre `ylim()` (elimina datos) y `coord_cartesian()` (zoom) |
 | [Equivalencias R · SQL · DAX](./notebooks/UD01-R-Herramienta-Big-Data.md#12-aplicación-en-bi-r-frente-a-sql-y-dax) | Tabla de traducción de tareas frecuentes para análisis de BI |
 | [Equivalencias de limpieza y estadística (R · SQL · DAX)](./notebooks/UD02-Pre-procesamiento-Procesamiento.md#7-equivalencias-r--sql--dax-complemento) | Limpieza, muestreo, medias y tendencia en las tres herramientas |
 
-> ℹ️ El código R de los notebooks se escribe y revisa aquí, pero **se ejecuta en RStudio**; las cifras de los ejemplos numéricos de UD1 a UD3 se verificaron replicándolas en Python.
+> ℹ️ El código R de los notebooks se escribe y revisa aquí, pero **se ejecuta en RStudio**; las cifras de los ejemplos numéricos de UD1 a UD3 y de UD5 se verificaron replicándolas en Python.
 
 ---
 
