@@ -20,7 +20,7 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | UD3 | Análisis de los datos | [Ver](./notebooks/UD03-Analisis-Datos.md) ✅ | S3 |
 | UD4 | Ggplot2 como librería | [Ver](./notebooks/UD04-Ggplot2-Libreria.md) ✅ | S4 |
 | UD5 | Ejes | [Ver](./notebooks/UD05-Ejes.md) ✅ | S5 |
-| UD6 | Títulos | ⏳ Pendiente | S6 |
+| UD6 | Títulos | [Ver](./notebooks/UD06-Titulos.md) ✅ | S6 |
 | UD7 | Leyendas | ⏳ Pendiente | S7 |
 | UD8 | Fondos y líneas de cuadrícula | ⏳ Pendiente | S8 |
 | UD9 | Colores | ⏳ Pendiente | S9 |
@@ -39,7 +39,7 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | Actividad Práctica 1 | R como herramienta Big Data (tema de la Unidad 1) | S5 | [Ver](./actividades/Actividad-Practica-1-R-Herramienta-Big-Data.md) ✅ |
 | Actividad Práctica 2 | por confirmar | S9 | ⏳ Pendiente |
 
-> ⚠️ La asignatura no tiene foros de discusión. Las semanas de las actividades y del examen son **tentativas**: se confirman en el campus.
+> ⚠️ La asignatura no tiene foros de discusión; la semana 6 no tuvo actividad práctica. Las semanas de las actividades y del examen son **tentativas**: se confirman en el campus.
 
 ---
 
@@ -56,6 +56,9 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | [`red_toy_comunidades.py`](./codigo/red_toy_comunidades.py) · [Figura](./img/red_comunidades.png) | Réplica en Python de la red de juguete de UD3 (verifica cifras y dibuja la red por comunidades) |
 | [`ejes_ggplot.R`](./codigo/ejes_ggplot.R) | Ejemplos de ejes con `airquality` (**no ejecutado**: correr en RStudio) |
 | [`ejes_limits_vs_zoom.py`](./codigo/ejes_limits_vs_zoom.py) · [Figura](./img/limits_vs_zoom.png) | Réplica en Python (datos inventados) de la diferencia entre `ylim()` (elimina datos) y `coord_cartesian()` (zoom) |
+| [Poner títulos claros, bien ubicados y consistentes (ggplot2)](./notebooks/UD06-Titulos.md#️-way-of-work--poner-títulos-claros-bien-ubicados-y-consistentes-ggplot2) | 7 pasos: qué debe entender quien lo mira → subtítulo y pie → etiqueta de figura → jerarquía visual → posición → fuente y consistencia → revisar |
+| [`titulos_ggplot.R`](./codigo/titulos_ggplot.R) | Ejemplos de títulos con `airquality` (**no ejecutado**: correr en RStudio) |
+| [`titulos_panel_vs_plot.py`](./codigo/titulos_panel_vs_plot.py) · [Figura](./img/titulos_panel_vs_plot.png) | Ilustración en Python (datos inventados) del título alineado al panel frente al gráfico completo y del interlineado |
 | [Equivalencias R · SQL · DAX](./notebooks/UD01-R-Herramienta-Big-Data.md#12-aplicación-en-bi-r-frente-a-sql-y-dax) | Tabla de traducción de tareas frecuentes para análisis de BI |
 | [Equivalencias de limpieza y estadística (R · SQL · DAX)](./notebooks/UD02-Pre-procesamiento-Procesamiento.md#7-equivalencias-r--sql--dax-complemento) | Limpieza, muestreo, medias y tendencia en las tres herramientas |
 

@@ -20,7 +20,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | UD3 | Elementos gráficos I | [Ver](./notebooks/UD03-Elementos-Graficos-I.md) ✅ | S3 |
 | UD4 | Elementos gráficos II | [Ver](./notebooks/UD04-Elementos-Graficos-II.md) ✅ | S4 |
 | UD5 | Elementos gráficos III | [Ver](./notebooks/UD05-Elementos-Graficos-III.md) ✅ | S5 |
-| UD6 | Elementos gráficos IV | ⏳ Pendiente | S6 |
+| UD6 | Elementos gráficos IV | [Ver](./notebooks/UD06-Elementos-Graficos-IV.md) ✅ | S6 |
 | UD7 | Análisis de datos | ⏳ Pendiente | S7 |
 | UD8 | Herramientas para análisis de datos | ⏳ Pendiente | S8 |
 | UD9 | Herramientas tecnológicas I | ⏳ Pendiente | S9 |
@@ -44,7 +44,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | Actividad Práctica 1 | La visualización de datos (presentación e infografía) | S5 | [Ver](./actividades/Actividad-Practica-1-Visualizacion-de-Datos.md) ✅ |
 | Actividad Práctica 2 | por confirmar | S8 | ⏳ Pendiente |
 
-> ⚠️ Las semanas de foros, actividades y examen son **tentativas**: se confirman en el campus.
+> ⚠️ Las semanas de foros, actividades y examen son **tentativas**: se confirman en el campus. La semana 6 no tuvo foro ni actividad práctica.
 
 ---
 
@@ -67,6 +67,9 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | [Figura: mapa de calor](./img/mapa_calor_pedidos.png) · [Figura: tabla de resaltado](./img/tabla_resaltado.png) · [Figura: treemap](./img/treemap_categorias.png) · [Figura: velas](./img/velas_insumo.png) | Resultado del script |
 | [`chartjunk_vs_claro.py`](./codigo/chartjunk_vs_claro.py) | Genera con datos inventados la comparación pastel con chartjunk vs barras ordenadas, y eje truncado vs eje desde cero |
 | [Figura: chartjunk vs claro](./img/chartjunk_vs_claro.png) · [Figura: eje truncado vs cero](./img/eje_truncado_vs_cero.png) | Resultado del script |
+| [Elegir el gráfico para jerarquía, relaciones, texto o historia](./notebooks/UD06-Elementos-Graficos-IV.md#️-way-of-work--elegir-el-gráfico-para-jerarquía-relaciones-texto-o-historia) | 7 pasos: pregunta → jerarquía: treemap → relaciones: red → texto: conteo por tema → historia: infografía → precisión → contexto |
+| [`elementos_graficos_iv.py`](./codigo/elementos_graficos_iv.py) | Genera con datos inventados el treemap de dos niveles, la red de seis clientes y la nube de palabras frente a barras por tema, y verifica las cifras |
+| [Figura: treemap jerárquico](./img/treemap_jerarquico.png) · [Figura: red de clientes](./img/red_clientes.png) · [Figura: nube vs barras](./img/nube_vs_barras.png) | Resultado del script |
 
 ---
 
@@ -87,3 +90,4 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![NetworkX](https://img.shields.io/badge/NetworkX-4C78A8?style=flat)
