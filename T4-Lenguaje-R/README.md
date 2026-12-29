@@ -21,7 +21,7 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | UD4 | Ggplot2 como librería | [Ver](./notebooks/UD04-Ggplot2-Libreria.md) ✅ | S4 |
 | UD5 | Ejes | [Ver](./notebooks/UD05-Ejes.md) ✅ | S5 |
 | UD6 | Títulos | [Ver](./notebooks/UD06-Titulos.md) ✅ | S6 |
-| UD7 | Leyendas | ⏳ Pendiente | S7 |
+| UD7 | Leyendas | [Ver](./notebooks/UD07-Leyendas.md) ✅ | S7 |
 | UD8 | Fondos y líneas de cuadrícula | ⏳ Pendiente | S8 |
 | UD9 | Colores | ⏳ Pendiente | S9 |
 | UD10 | Temas | ⏳ Pendiente | S10 |
@@ -39,7 +39,7 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | Actividad Práctica 1 | R como herramienta Big Data (tema de la Unidad 1) | S5 | [Ver](./actividades/Actividad-Practica-1-R-Herramienta-Big-Data.md) ✅ |
 | Actividad Práctica 2 | por confirmar | S9 | ⏳ Pendiente |
 
-> ⚠️ La asignatura no tiene foros de discusión; la semana 6 no tuvo actividad práctica. Las semanas de las actividades y del examen son **tentativas**: se confirman en el campus.
+> ⚠️ La asignatura no tiene foros de discusión; las semanas 6 y 7 no tuvieron actividad práctica. Las semanas de las actividades y del examen son **tentativas**: se confirman en el campus.
 
 ---
 
@@ -59,6 +59,9 @@ Asignatura enfocada en el uso del lenguaje R como herramienta para el descubrimi
 | [Poner títulos claros, bien ubicados y consistentes (ggplot2)](./notebooks/UD06-Titulos.md#️-way-of-work--poner-títulos-claros-bien-ubicados-y-consistentes-ggplot2) | 7 pasos: qué debe entender quien lo mira → subtítulo y pie → etiqueta de figura → jerarquía visual → posición → fuente y consistencia → revisar |
 | [`titulos_ggplot.R`](./codigo/titulos_ggplot.R) | Ejemplos de títulos con `airquality` (**no ejecutado**: correr en RStudio) |
 | [`titulos_panel_vs_plot.py`](./codigo/titulos_panel_vs_plot.py) · [Figura](./img/titulos_panel_vs_plot.png) | Ilustración en Python (datos inventados) del título alineado al panel frente al gráfico completo y del interlineado |
+| [Dar a un gráfico una leyenda clara y bien ubicada (ggplot2)](./notebooks/UD07-Leyendas.md#️-way-of-work--dar-a-un-gráfico-una-leyenda-clara-y-bien-ubicada-ggplot2) | 7 pasos: ¿la necesito? → título → posición → orden y etiquetas por nombre → símbolos → capas fuera de la leyenda → revisar |
+| [`leyendas_ggplot.R`](./codigo/leyendas_ggplot.R) | Las 14 tareas de leyendas con `airquality` (**no ejecutado**: correr en RStudio) |
+| [`leyendas_ilustracion.py`](./codigo/leyendas_ilustracion.py) · [Figura](./img/leyendas_ilustracion.png) | Ilustración en Python (datos inventados) de la posición de la leyenda, el tamaño de los símbolos, la leyenda manual y las etiquetas por posición tras reordenar |
 | [Equivalencias R · SQL · DAX](./notebooks/UD01-R-Herramienta-Big-Data.md#12-aplicación-en-bi-r-frente-a-sql-y-dax) | Tabla de traducción de tareas frecuentes para análisis de BI |
 | [Equivalencias de limpieza y estadística (R · SQL · DAX)](./notebooks/UD02-Pre-procesamiento-Procesamiento.md#7-equivalencias-r--sql--dax-complemento) | Limpieza, muestreo, medias y tendencia en las tres herramientas |
 

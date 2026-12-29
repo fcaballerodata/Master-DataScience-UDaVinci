@@ -14,16 +14,16 @@ Ingeniero Mecánico · BI Analyst · Data Scientist en formación
 
 ## 📈 Progreso general del programa
 
-![Progreso](https://img.shields.io/badge/Progreso%20del%20programa-72%25-2DD4BF?style=for-the-badge)
+![Progreso](https://img.shields.io/badge/Progreso%20del%20programa-74%25-2DD4BF?style=for-the-badge)
 
 ```
 T1 ████████████████████ 100%  ✅ Completado
 T2 ████████████████████ 100%  ✅ Completado
 T3 ████████████████████ 100%  ✅ Completado (Semana 10/10)
-T4 ████████████░░░░░░░░  60%  🔄 En curso (Semana 6/10)
+T4 ██████████████░░░░░░  70%  🔄 En curso (Semana 7/10)
 T5 ░░░░░░░░░░░░░░░░░░░░   0%  ⏳ Pendiente
 ──────────────────────────────
-Programa completo: ██████████████░░░░░░ ~72% (36 de 50 semanas)
+Programa completo: ███████████████░░░░░ ~74% (37 de 50 semanas)
 ```
 
 ---
@@ -237,7 +237,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | UD4 | Ggplot2 como librería | [Ver](./T4-Lenguaje-R/notebooks/UD04-Ggplot2-Libreria.md) ✅ |
 | UD5 | Ejes | [Ver](./T4-Lenguaje-R/notebooks/UD05-Ejes.md) ✅ |
 | UD6 | Títulos | [Ver](./T4-Lenguaje-R/notebooks/UD06-Titulos.md) ✅ |
-| UD7 | Leyendas | ⏳ |
+| UD7 | Leyendas | [Ver](./T4-Lenguaje-R/notebooks/UD07-Leyendas.md) ✅ |
 | UD8 | Fondos y líneas de cuadrícula | ⏳ |
 | UD9 | Colores | ⏳ |
 | UD10 | Temas | ⏳ |
@@ -256,7 +256,7 @@ El objetivo es doble: registro académico personal y portafolio profesional púb
 | UD4 | Elementos gráficos II | [Ver](./T4-Visualizacion-Datos/notebooks/UD04-Elementos-Graficos-II.md) ✅ |
 | UD5 | Elementos gráficos III | [Ver](./T4-Visualizacion-Datos/notebooks/UD05-Elementos-Graficos-III.md) ✅ |
 | UD6 | Elementos gráficos IV | [Ver](./T4-Visualizacion-Datos/notebooks/UD06-Elementos-Graficos-IV.md) ✅ |
-| UD7 | Análisis de datos | ⏳ |
+| UD7 | Análisis de datos | [Ver](./T4-Visualizacion-Datos/notebooks/UD07-Analisis-de-Datos.md) ✅ |
 | UD8 | Herramientas para análisis de datos | ⏳ |
 | UD9 | Herramientas tecnológicas I | ⏳ |
 | UD10 | Herramientas tecnológicas II | ⏳ |
@@ -303,6 +303,8 @@ Checklists paso a paso, reutilizables cada vez que aplico un tipo de análisis r
 | Poner títulos claros, bien ubicados y consistentes (7 pasos: qué debe entender quien lo mira → subtítulo y pie → etiqueta de figura → jerarquía visual → posición → fuente y consistencia → revisar; ilustración en Python verificada, código R sin ejecutar) | Lenguaje R | [Ver dentro de UD06](./T4-Lenguaje-R/notebooks/UD06-Titulos.md#️-way-of-work--poner-títulos-claros-bien-ubicados-y-consistentes-ggplot2) |
 | Elegir y calibrar un gráfico alternativo (7 pasos: pregunta → ¿necesito el número? → escala de color → aclarar qué árbol → comparar áreas con cuidado → velas: describir, no predecir → contexto; código en Python probado) | Visualización de Datos | [Ver dentro de UD05](./T4-Visualizacion-Datos/notebooks/UD05-Elementos-Graficos-III.md#️-way-of-work--elegir-y-calibrar-un-gráfico-alternativo-calor-resaltado-árbol-o-velas) |
 | Elegir el gráfico para jerarquía, relaciones, texto o historia (7 pasos: pregunta → jerarquía: treemap → relaciones: red → texto: conteo por tema → historia: infografía → precisión → contexto; código en Python probado) | Visualización de Datos | [Ver dentro de UD06](./T4-Visualizacion-Datos/notebooks/UD06-Elementos-Graficos-IV.md#️-way-of-work--elegir-el-gráfico-para-jerarquía-relaciones-texto-o-historia) |
+| Dar a un gráfico una leyenda clara y bien ubicada (7 pasos: ¿la necesito? → título → posición → orden y etiquetas por nombre → símbolos → capas fuera de la leyenda → revisar; ilustración en Python verificada, código R sin ejecutar) | Lenguaje R | [Ver dentro de UD07](./T4-Lenguaje-R/notebooks/UD07-Leyendas.md#️-way-of-work--dar-a-un-gráfico-una-leyenda-clara-y-bien-ubicada-ggplot2) |
+| Elegir el tipo de análisis y el gráfico que responde la pregunta (7 pasos: pregunta → tipo → datos → descriptivo → diagnóstico → predictivo o prescriptivo con backtest y rango → comunicar; código en Python probado) | Visualización de Datos | [Ver dentro de UD07](./T4-Visualizacion-Datos/notebooks/UD07-Analisis-de-Datos.md#️-way-of-work--elegir-el-tipo-de-análisis-y-el-gráfico-que-responde-la-pregunta) |
 
 ---
 
