@@ -21,7 +21,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | UD4 | Elementos gráficos II | [Ver](./notebooks/UD04-Elementos-Graficos-II.md) ✅ | S4 |
 | UD5 | Elementos gráficos III | [Ver](./notebooks/UD05-Elementos-Graficos-III.md) ✅ | S5 |
 | UD6 | Elementos gráficos IV | [Ver](./notebooks/UD06-Elementos-Graficos-IV.md) ✅ | S6 |
-| UD7 | Análisis de datos | ⏳ Pendiente | S7 |
+| UD7 | Análisis de datos | [Ver](./notebooks/UD07-Analisis-de-Datos.md) ✅ | S7 |
 | UD8 | Herramientas para análisis de datos | ⏳ Pendiente | S8 |
 | UD9 | Herramientas tecnológicas I | ⏳ Pendiente | S9 |
 | UD10 | Herramientas tecnológicas II | ⏳ Pendiente | S10 |
@@ -44,7 +44,7 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | Actividad Práctica 1 | La visualización de datos (presentación e infografía) | S5 | [Ver](./actividades/Actividad-Practica-1-Visualizacion-de-Datos.md) ✅ |
 | Actividad Práctica 2 | por confirmar | S8 | ⏳ Pendiente |
 
-> ⚠️ Las semanas de foros, actividades y examen son **tentativas**: se confirman en el campus. La semana 6 no tuvo foro ni actividad práctica.
+> ⚠️ Las semanas de foros, actividades y examen son **tentativas**: se confirman en el campus. Las semanas 6 y 7 no tuvieron foro ni actividad práctica.
 
 ---
 
@@ -70,6 +70,9 @@ Asignatura enfocada en los conceptos, las características y los elementos gráf
 | [Elegir el gráfico para jerarquía, relaciones, texto o historia](./notebooks/UD06-Elementos-Graficos-IV.md#️-way-of-work--elegir-el-gráfico-para-jerarquía-relaciones-texto-o-historia) | 7 pasos: pregunta → jerarquía: treemap → relaciones: red → texto: conteo por tema → historia: infografía → precisión → contexto |
 | [`elementos_graficos_iv.py`](./codigo/elementos_graficos_iv.py) | Genera con datos inventados el treemap de dos niveles, la red de seis clientes y la nube de palabras frente a barras por tema, y verifica las cifras |
 | [Figura: treemap jerárquico](./img/treemap_jerarquico.png) · [Figura: red de clientes](./img/red_clientes.png) · [Figura: nube vs barras](./img/nube_vs_barras.png) | Resultado del script |
+| [Elegir el tipo de análisis y el gráfico que responde la pregunta](./notebooks/UD07-Analisis-de-Datos.md#️-way-of-work--elegir-el-tipo-de-análisis-y-el-gráfico-que-responde-la-pregunta) | 7 pasos: pregunta → tipo → datos → descriptivo → diagnóstico → predictivo o prescriptivo (con backtest y rango) → comunicar |
+| [`analisis_de_datos_ejemplos.py`](./codigo/analisis_de_datos_ejemplos.py) | Con datos inventados: tabla de frecuencias, descriptivo, diagnóstico, tendencia con backtest y programación lineal; verifica las cifras |
+| [Figura: cuatro tipos de análisis](./img/analisis_cuatro_tipos.png) | Resultado del script |
 
 ---
 
